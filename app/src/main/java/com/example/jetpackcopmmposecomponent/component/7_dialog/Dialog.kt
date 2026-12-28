@@ -38,7 +38,7 @@ import androidx.compose.ui.window.DialogProperties
 import com.example.jetpackcopmmposecomponent.R
 
 @Composable
-fun DialogExamples(modifier: Modifier = Modifier) {
+fun DialogExamples() {
 
     val context = LocalContext.current
     val openAlertDialog = remember { mutableStateOf(false) }

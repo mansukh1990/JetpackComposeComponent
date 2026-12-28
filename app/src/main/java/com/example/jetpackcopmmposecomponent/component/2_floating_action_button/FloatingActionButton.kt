@@ -38,8 +38,10 @@ fun FloatingActionButtonExample() {
 @Composable
 fun SimpleFloatingActionButton() {
 
-    FloatingActionButton(onClick = {
-    }
+    FloatingActionButton(
+        onClick = {
+    },
+        shape = FloatingActionButtonDefaults.largeShape
     ) {
         Icon(
             Icons.Filled.Add,
@@ -55,7 +57,7 @@ fun SmallFloatingActionButton() {
         onClick = {
         },
        containerColor = MaterialTheme.colorScheme.error,
-        contentColor = MaterialTheme.colorScheme.secondary
+        contentColor = MaterialTheme.colorScheme.onSurfaceVariant
     ) {
         Icon(
             Icons.Filled.Add,

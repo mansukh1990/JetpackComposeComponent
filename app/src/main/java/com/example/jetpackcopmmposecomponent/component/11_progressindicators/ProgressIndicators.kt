@@ -1,7 +1,9 @@
 package com.example.jetpackcopmmposecomponent.component.`11_progressindicators`
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
@@ -20,7 +22,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.example.jetpackcopmmposecomponent.component.CircularProgressbar.CircularProgressbar
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -33,7 +34,8 @@ fun LinearDeterminateIndicator() {
     Column(
         verticalArrangement = Arrangement.spacedBy(12.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier.fillMaxWidth()
+        modifier = Modifier
+            .fillMaxWidth()
             .padding(16.dp)
     ) {
         Button(
@@ -45,8 +47,7 @@ fun LinearDeterminateIndicator() {
                     }
                     loading = false
                 }
-            },
-            enabled = !loading
+            }, enabled = !loading
         ) {
             Text("Start Loading")
         }
@@ -54,14 +55,12 @@ fun LinearDeterminateIndicator() {
             LinearProgressIndicator(
                 progress = {
                     currentProcess
-                },
-                modifier = Modifier.fillMaxWidth()
+                }, modifier = Modifier.fillMaxWidth()
             )
             CircularProgressIndicator(
                 progress = {
                     currentProcess
-                },
-                modifier = Modifier.fillMaxWidth()
+                }, modifier = Modifier.fillMaxWidth()
             )
         }
     }
@@ -79,15 +78,31 @@ suspend fun loadProgerss(updateProcess: (Float) -> Unit) {
 fun IndeterminateCircularIndicator() {
     var loading by remember { mutableStateOf(false) }
 
-    Button(onClick = { loading = true }, enabled = !loading) {
-        Text("Start loading")
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier = Modifier.fillMaxSize()
+    ) {
+        Column(
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Button(
+                onClick = {
+                    loading = true
+                }, enabled = !loading
+            ) {
+                Text("Start loading")
+            }
+
+            if (!loading) return
+
+            CircularProgressIndicator(
+                modifier = Modifier.width(64.dp),
+                color = MaterialTheme.colorScheme.secondary,
+                trackColor = MaterialTheme.colorScheme.surfaceVariant,
+            )
+        }
     }
 
-    if (!loading) return
 
-    CircularProgressIndicator(
-        modifier = Modifier.width(64.dp),
-        color = MaterialTheme.colorScheme.secondary,
-        trackColor = MaterialTheme.colorScheme.surfaceVariant,
-    )
 }

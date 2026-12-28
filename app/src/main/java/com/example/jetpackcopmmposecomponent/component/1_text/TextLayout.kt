@@ -43,26 +43,27 @@ fun TextLayout(name: String, modifier: Modifier) {
 
 }
 
-//@Composable
-//fun TextComposable(name: String) {
-//    Text(
-//        text = "Hello $name",
-//        mofifier = Modifier.padding(20.dp)
-//            .fillMaxSize(),
-//        color = TODO(),
-//        fontSize = TODO(),
-//        fontStyle = TODO(),
-//        fontWeight = TODO(),
-//        fontFamily = TODO(),
-//        letterSpacing = TODO(),
-//        textDecoration = TODO(),
-//        textAlign = TODO(),
-//        lineHeight = TODO(),
-//        overflow = TODO(),
-//        softWrap = TODO(),
-//        maxLines = TODO(),
-//        minLines = TODO(),
-//        onTextLayout = TODO(),
-//        style = TODO()
-//  )
-//}
+/*@Composable
+fun TextComposable(name: String) {
+    Text(
+        text = "Hello $name",
+        mofifier = Modifier
+            .padding(20.dp)
+            .fillMaxSize(),
+        color = TODO(),
+        fontSize = TODO(),
+        fontStyle = TODO(),
+        fontWeight = TODO(),
+        fontFamily = TODO(),
+        letterSpacing = TODO(),
+        textDecoration = TODO(),
+        textAlign = TODO(),
+        lineHeight = TODO(),
+        overflow = TODO(),
+        softWrap = TODO(),
+        maxLines = TODO(),
+        minLines = TODO(),
+        onTextLayout = TODO(),
+        style = TODO()
+    )
+}*/

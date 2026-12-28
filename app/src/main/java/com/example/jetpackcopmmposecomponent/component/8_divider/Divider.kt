@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -53,7 +54,7 @@ fun VerticalDividerExample(modifier: Modifier = Modifier) {
         modifier = Modifier
             .fillMaxWidth()
             .height(IntrinsicSize.Min),
-        horizontalArrangement = Arrangement.SpaceEvenly
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         Text(
             "First item in row ssfsf fs fsf",
@@ -63,12 +64,16 @@ fun VerticalDividerExample(modifier: Modifier = Modifier) {
         VerticalDivider(
             thickness = 2.dp,
             color = Color.DarkGray,
+            modifier = Modifier
+                .fillMaxHeight()
+                .align(Alignment.CenterVertically)
+
         )
         Text(
             "Second item in row",
             modifier = Modifier
                 .weight(1f),
-            textAlign = TextAlign.End
+            textAlign = TextAlign.Start
         )
 
 

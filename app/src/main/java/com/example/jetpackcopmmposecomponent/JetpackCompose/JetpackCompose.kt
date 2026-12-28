@@ -17,10 +17,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.jetpackcopmmposecomponent.component.`10_navigationrail`.NavigationRailExample
+import com.example.jetpackcopmmposecomponent.component.`11_progressindicators`.IndeterminateCircularIndicator
+import com.example.jetpackcopmmposecomponent.component.`11_progressindicators`.LinearDeterminateIndicator
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.`5_chip`.Chip
-import com.example.jetpackcopmmposecomponent.component.`6_datepicker`.DatePickerDocked
-import com.example.jetpackcopmmposecomponent.component.`6_datepicker`.ShowDatePickerModal
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
@@ -169,7 +169,7 @@ class JetpackCompose : ComponentActivity() {
             //Carousel()
             //Chip()
             //DatePickerDocked()
-            ShowDatePickerModal()
+            //ShowDatePickerModal()
             //DialogExamples()
             //Divider()
             //MinimalDropdownMenu()
@@ -178,9 +178,9 @@ class JetpackCompose : ComponentActivity() {
 //            DetailedDrawerExample(
 //                content = {}
 //            )
-          //NavigationRailExample()
+            //NavigationRailExample()
             //LinearDeterminateIndicator()
-            //IndeterminateCircularIndicator()
+            IndeterminateCircularIndicator()
             //PullToRefreshBasic()
             //PullToRefreshCustomStyle()
             //RadioButtonSingleSelection()
