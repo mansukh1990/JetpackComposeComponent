@@ -54,6 +54,7 @@ fun TextFieldsLayout() {
     val context = LocalContext.current
 
     var name by remember { mutableStateOf("") }
+    var surName by remember { mutableStateOf("") }
     var username by remember { mutableStateOf("") }
     val focusRequester = remember { FocusRequester() }
     val controller = LocalSoftwareKeyboardController.current
@@ -93,11 +94,9 @@ fun TextFieldsLayout() {
             },
             trailingIcon = {
                 if (name.isNotEmpty()) {
-                    IconButton(
-                        onClick = {
-                            name = ""
-                        }
-                    ) {
+                    IconButton(onClick = {
+                        name = ""
+                    }) {
                         Icon(Icons.Default.Close, contentDescription = "")
 
                     }
@@ -133,27 +132,32 @@ fun TextFieldsLayout() {
             modifier = Modifier.height(20.dp)
         )
         TextField(
-            value = "",
-            onValueChange = {
-
-            },
-            colors = TextFieldDefaults.textFieldColors(
+            value = surName, onValueChange = {
+                surName = it
+            }, textStyle = TextStyle(
+                color = Color.Black, fontSize = 20.sp
+            ), label = {
+                Text(
+                    text = "Surname"
+                )
+            }, colors = TextFieldDefaults.textFieldColors(
                 focusedIndicatorColor = Color.Transparent,
                 unfocusedIndicatorColor = Color.Transparent
-            ),
-            shape = RoundedCornerShape(16.dp),
-            modifier = Modifier.fillMaxWidth()
+            ), shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth()
         )
         Spacer(
             modifier = Modifier.height(20.dp)
         )
-        OutlinedTextField(value = "", onValueChange = {},
+        OutlinedTextField(
+            value = "",
+            onValueChange = {},
             modifier = Modifier.fillMaxWidth())
         Spacer(
             modifier = Modifier.height(20.dp)
         )
         BasicTextField(
-            value = username, onValueChange = {
+            value = username,
+            onValueChange = {
                 username = it
             },
             decorationBox = {
@@ -163,8 +167,7 @@ fun TextFieldsLayout() {
                         .border(1.dp, Color.Black, RoundedCornerShape(8.dp))
                 ) {
                     Row(
-                        modifier = Modifier
-                            .padding(10.dp)
+                        modifier = Modifier.padding(10.dp)
                     ) {
                         Icon(Icons.Default.Search, contentDescription = "")
                         it.invoke()
@@ -174,29 +177,24 @@ fun TextFieldsLayout() {
             },
             cursorBrush = Brush.linearGradient(
                 listOf(
-                    Color.Blue,
-                    Color.Black,
-                    Color.Magenta,
-                    Color.Gray
+                    Color.Blue, Color.Black, Color.Magenta, Color.Gray
                 )
-            ),
-            onTextLayout = {
-                if (it.lineCount == 3)
-                    Toast.makeText(context, "you reached max line limit", Toast.LENGTH_SHORT).show()
-            }
-        )
+            ), onTextLayout = {
+                if (it.lineCount == 3) Toast.makeText(
+                    context,
+                    "you reached max line limit",
+                    Toast.LENGTH_SHORT
+                ).show()
+            })
         Spacer(modifier = Modifier.height(20.dp))
         EditableDataRowWithBasicTextField(
-            label = "Name",
-            value = name,
-            isEditable = true,
-            onValueChange = {
+            label = "Name", value = name, isEditable = true, onValueChange = {
                 name = it
-            }
-        )
+            })
 
     }
 }
+
 @Composable
 fun EditableDataRowWithBasicTextField(
     label: String,
@@ -233,9 +231,7 @@ fun EditableDataRowWithBasicTextField(
                     .padding(8.dp)
             ) {
                 Text(
-                    text = value,
-                    fontSize = 14.sp,
-                    fontWeight = FontWeight.Bold
+                    text = value, fontSize = 14.sp, fontWeight = FontWeight.Bold
                 )
             }
         }
