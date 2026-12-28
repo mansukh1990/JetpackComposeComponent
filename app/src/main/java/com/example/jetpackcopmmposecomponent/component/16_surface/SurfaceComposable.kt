@@ -23,10 +23,10 @@ import androidx.compose.ui.unit.sp
 
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun SurfaceComposable(modifier: Modifier = Modifier) {
+fun SurfaceComposable() {
 
     Surface(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
             .height(200.dp)
             .padding(20.dp)
@@ -37,7 +37,7 @@ fun SurfaceComposable(modifier: Modifier = Modifier) {
         border = BorderStroke(1.dp, Color.Red)
     ) {
         Box(
-            modifier = modifier.fillMaxSize(),
+            modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.Center
         ) {
             Text(
