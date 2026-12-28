@@ -30,9 +30,11 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import com.example.jetpackcopmmposecomponent.R
 
 @Composable
@@ -136,9 +138,11 @@ fun AlertDialogExample(
             onDismissRequest()
         },
         confirmButton = {
-            TextButton(onClick = {
+            TextButton(
+                onClick = {
                 onConfirmation()
-            }) {
+                }
+            ) {
                 Text("Confirm")
             }
         },
@@ -155,7 +159,12 @@ fun AlertDialogExample(
             Icon(icon, contentDescription = null)
         },
         text = {
-            Text(dialogText)
+            Text(
+                text = dialogText,
+                style = TextStyle(
+                    textAlign = TextAlign.Center
+                )
+            )
         },
         title = {
             Text(dialogTitle)
@@ -199,7 +208,10 @@ fun DialogWithImage(
     painter: Painter,
     imageDescription: String,
 ) {
-    Dialog(onDismissRequest = { onDismissRequest() }) {
+    Dialog(
+        onDismissRequest = { onDismissRequest() },
+        properties = DialogProperties(dismissOnClickOutside = false)
+    ) {
         Card(
             modifier = Modifier
                 .fillMaxWidth()

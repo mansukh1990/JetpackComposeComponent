@@ -38,7 +38,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun Chip(modifier: Modifier = Modifier) {
+fun Chip() {
 
     Column(
         modifier = Modifier
@@ -67,7 +67,7 @@ fun Chip(modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun AssistChipExample(modifier: Modifier = Modifier) {
+fun AssistChipExample() {
 
     val context = LocalContext.current
 
@@ -90,7 +90,7 @@ fun AssistChipExample(modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun FilterChipExample(modifier: Modifier = Modifier) {
+fun FilterChipExample() {
     var enabled by remember { mutableStateOf(true) }
 
     FilterChip(
@@ -159,7 +159,7 @@ fun InputChipExample(
 }
 
 @Composable
-fun SuggestionChipExample(modifier: Modifier = Modifier) {
+fun SuggestionChipExample() {
     SuggestionChip(
         onClick = {
 
@@ -194,7 +194,7 @@ fun ElevatedAssistChipExample(modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun ElevatedFilterChipExample(modifier: Modifier = Modifier) {
+fun ElevatedFilterChipExample() {
     var enabled by remember { mutableStateOf(true) }
 
     ElevatedFilterChip(
@@ -224,7 +224,7 @@ fun ElevatedFilterChipExample(modifier: Modifier = Modifier) {
 }
 
 @Composable
-fun ElevatedSuggestionChipExample(modifier: Modifier = Modifier) {
+fun ElevatedSuggestionChipExample() {
     ElevatedSuggestionChip(
         onClick = {
 

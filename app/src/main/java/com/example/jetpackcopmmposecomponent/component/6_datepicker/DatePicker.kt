@@ -102,7 +102,7 @@ fun convertMillisToDate(millis: Long): String {
 }
 
 @Composable
-fun ShowDatePickerModal(modifier: Modifier = Modifier) {
+fun ShowDatePickerModal() {
     var showDatePicker by remember { mutableStateOf(false) }
     var selectedDate by remember { mutableStateOf("") }
 

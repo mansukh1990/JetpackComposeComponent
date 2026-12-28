@@ -54,7 +54,7 @@ fun SmallFloatingActionButton() {
     SmallFloatingActionButton(
         onClick = {
         },
-       containerColor = MaterialTheme.colorScheme.secondaryContainer,
+       containerColor = MaterialTheme.colorScheme.error,
         contentColor = MaterialTheme.colorScheme.secondary
     ) {
         Icon(
@@ -86,9 +86,10 @@ fun ExtendedFloatingActionButton() {
         icon = {
             Icon(
                 Icons.Filled.Edit,
-                contentDescription = null
+                contentDescription = null,
             )
         },
+        containerColor = MaterialTheme.colorScheme.secondary,
         text = {
             Text(
                 text = "Extended FAB"
