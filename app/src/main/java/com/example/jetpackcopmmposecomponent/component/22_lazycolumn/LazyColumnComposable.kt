@@ -35,9 +35,9 @@ import androidx.compose.ui.unit.sp
 fun LazyColumnComposable(modifier: Modifier = Modifier) {
 
     LazyColumn(
-        modifier = modifier,
-        contentPadding = PaddingValues(6.dp),
-        verticalArrangement = Arrangement.spacedBy(6.dp),
+        modifier = Modifier,
+        contentPadding = PaddingValues(10.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
         reverseLayout = false
     ) {
         items(cricketPlayerList) { it ->

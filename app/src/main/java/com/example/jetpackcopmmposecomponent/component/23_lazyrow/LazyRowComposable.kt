@@ -1,7 +1,9 @@
 package com.example.jetpackcopmmposecomponent.component.`23_lazyrow`
 
+import android.widget.Toast
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -24,6 +26,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
@@ -31,16 +34,20 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun LazyRowComposable(modifier: Modifier = Modifier) {
+fun LazyRowComposable() {
+
+    val context = LocalContext.current
 
     LazyRow (
-        modifier = modifier,
+        modifier = Modifier,
         contentPadding = PaddingValues(6.dp),
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         reverseLayout = false
     ) {
         items(cricketPlayerList) { it ->
-            CricketerItem(name = it.name, color = it.color)
+            CricketerItem(name = it.name, color = it.color, onClick = {
+                Toast.makeText(context, it.name, Toast.LENGTH_SHORT).show()
+            })
 
 
         }
@@ -50,18 +57,20 @@ fun LazyRowComposable(modifier: Modifier = Modifier) {
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun CricketerItem(
-    modifier: Modifier = Modifier,
     name: String,
-    color: Color
+    color: Color,
+    onClick: () -> Unit = {}
 ) {
     Surface(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
             .shadow(
                 elevation = 10.dp,
                 shape = RoundedCornerShape(15.dp), spotColor = color
+            )
+            .clickable(
+                onClick = onClick
             ),
-        color = Color.White,
         shadowElevation = 10.dp,
         shape = RoundedCornerShape(15.dp),
         border = BorderStroke(1.dp, color)
@@ -71,7 +80,7 @@ fun CricketerItem(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Icon(
-                modifier = modifier
+                modifier = Modifier
                     .size(40.dp)
                     .padding(start = 10.dp)
                     .clip(CircleShape)
@@ -81,7 +90,7 @@ fun CricketerItem(
                 tint = Color.White
             )
             Text(
-                modifier = modifier.padding(10.dp),
+                modifier = Modifier.padding(10.dp),
                 text = name,
                 style = TextStyle(
                     fontSize = 30.sp,
