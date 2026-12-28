@@ -84,9 +84,14 @@ fun TextFieldComposable(
                 )
             },
             trailingIcon = {
+                if (text.isNotEmpty())
                 Icon(
                     imageVector = Icons.Default.Done, contentDescription = "Done Icon"
                 )
+                else
+                    Icon(
+                        imageVector = Icons.Default.Email, contentDescription = "Email Icon"
+                    )
             },
         prefix = {
             Text(
@@ -163,7 +168,6 @@ fun TextFieldComposable(
                                 ImageVector.vectorResource(id = R.drawable.visibility_off_24dp_1f1f1f_fill0_wght400_grad0_opsz24)
                             } else {
                                 ImageVector.vectorResource(id = R.drawable.visibility_24dp_1f1f1f_fill0_wght400_grad0_opsz24)
-
                             },
                         contentDescription = "Visibility Icon"
                     )

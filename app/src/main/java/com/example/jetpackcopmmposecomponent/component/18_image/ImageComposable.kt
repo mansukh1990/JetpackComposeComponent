@@ -40,11 +40,10 @@ fun ImageComposable(modifier: Modifier = Modifier) {
             modifier = modifier.size(100.dp),
             painter = painterResource(id = R.drawable.person_1),
             contentDescription = "",
-            contentScale = ContentScale.Inside,
+            contentScale = ContentScale.Crop,
             alignment = Alignment.Center,
             alpha = 1f,
-            colorFilter = ColorFilter.tint(Color.Green, blendMode = BlendMode.Overlay
-            )
+            //colorFilter = ColorFilter.tint(Color.Green, blendMode = BlendMode.Overlay)
         )
     }
 

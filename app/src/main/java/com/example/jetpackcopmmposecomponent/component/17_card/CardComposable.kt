@@ -32,10 +32,10 @@ import androidx.compose.ui.unit.sp
 
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun CardComposable(modifier: Modifier = Modifier) {
+fun CardComposable() {
 
     Card(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
             .height(200.dp)
             .padding(20.dp)
@@ -43,14 +43,14 @@ fun CardComposable(modifier: Modifier = Modifier) {
                 elevation = 10.dp,
                 shape = RoundedCornerShape(15.dp), spotColor = Color.Red
             ),
-        colors = CardDefaults.cardColors().copy(
-            containerColor = Color.Yellow
+        colors = CardDefaults.cardColors(
+            containerColor = Color.White
         ),
         shape = RoundedCornerShape(15.dp),
         border = BorderStroke(1.dp, Color.Red)
     ) {
         Box(
-            modifier = modifier.fillMaxSize(),
+            modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.Center
         ) {
             Text(
@@ -95,8 +95,14 @@ fun CardExample() {
 @Composable
 fun CardMinimalExample() {
 
-    Card() {
-        Text(text = "Hello, world!")
+    Card(
+        modifier = Modifier
+            .padding(10.dp)
+    ) {
+        Text(
+            modifier = Modifier.padding(10.dp),
+            text = "Hello, world!"
+        )
     }
 
 }
@@ -112,12 +118,17 @@ fun FilledCardExample() {
             width = 240.dp, height = 100.dp
         )
     ) {
-        Text(
-            text = "Filled",
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(16.dp), textAlign = TextAlign.Center
-        )
+        Box(
+            modifier = Modifier.fillMaxSize(),
+            contentAlignment = Alignment.Center
+        ) {
+            Text(
+                text = "Filled",
+                textAlign = TextAlign.Center
+
+            )
+        }
+
     }
 
 }

@@ -17,7 +17,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.jetpackcopmmposecomponent.component.`16_surface`.SurfaceComposable
+import com.example.jetpackcopmmposecomponent.component.`19_icons`.ImageAndIcon
+import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldComposable
+import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldLayout
+import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldsLayout
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
@@ -86,7 +89,7 @@ class JetpackCompose : ComponentActivity() {
             //RowComposable()
             //BoxComposable()
             //BoxLayout()
-            SurfaceComposable()
+            //SurfaceComposable()
             //CardComposable()
             //CardExample()
             //CounterApp(modifier = modifier)
@@ -95,7 +98,7 @@ class JetpackCompose : ComponentActivity() {
             //ImageAndIcon()
             //TextFieldComposable()
             //TextFieldLayout()
-            //TextFieldsLayout()
+            TextFieldsLayout()
             //ChipsComposable()
             //FilterChipLayout()
             //LazyColumnComposable()

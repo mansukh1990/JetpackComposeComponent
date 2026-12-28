@@ -17,6 +17,7 @@ import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.Icon
+import androidx.compose.material.IconButton
 import androidx.compose.material.OutlinedTextField
 import androidx.compose.material.Text
 import androidx.compose.material.TextField
@@ -91,7 +92,17 @@ fun TextFieldsLayout() {
                 Icon(Icons.Default.Search, contentDescription = "")
             },
             trailingIcon = {
-                if (name.isNotEmpty()) Icon(Icons.Default.Close, contentDescription = "")
+                if (name.isNotEmpty()) {
+                    IconButton(
+                        onClick = {
+                            name = ""
+                        }
+                    ) {
+                        Icon(Icons.Default.Close, contentDescription = "")
+
+                    }
+                }
+
             },
 //            isError = true,
 //            visualTransformation = PasswordVisualTransformation(),
@@ -108,7 +119,9 @@ fun TextFieldsLayout() {
                 focusedIndicatorColor = Color.Transparent,
                 unfocusedIndicatorColor = Color.Transparent
             ),
-            modifier = Modifier.focusRequester(focusRequester).fillMaxWidth(),
+            modifier = Modifier
+                .focusRequester(focusRequester)
+                .fillMaxWidth(),
             keyboardActions = KeyboardActions(onDone = {
                 controller?.hide()
             }, onNext = {

@@ -14,16 +14,16 @@ import androidx.compose.ui.tooling.preview.Preview
 
 @Preview
 @Composable
-fun IconsComposable(modifier: Modifier = Modifier) {
+fun IconsComposable() {
 
     val context = LocalContext.current
 
     IconButton(
-        modifier = modifier,
+        modifier = Modifier,
         onClick = {
             Toast.makeText(context, "Delete Item", Toast.LENGTH_SHORT).show()
         },
-        colors = IconButtonDefaults.iconButtonColors().copy(
+        colors = IconButtonDefaults.iconButtonColors(
             containerColor = Color.Blue
         )
     ) {
