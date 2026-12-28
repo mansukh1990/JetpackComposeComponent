@@ -27,7 +27,8 @@ fun ButtonLayout() {
     val context = LocalContext.current
 
     Box(
-        modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center
+        modifier = Modifier.fillMaxSize(),
+        contentAlignment = Alignment.Center
     ) {
         Column {
 
@@ -65,7 +66,8 @@ fun ButtonLayout() {
             TextButton(
                 onClick = {
                     Toast.makeText(context, "Text Button", Toast.LENGTH_SHORT).show()
-                }
+                },
+                modifier = Modifier.align(Alignment.CenterHorizontally)
             ) {
                 Text(text = "Text Button")
             }

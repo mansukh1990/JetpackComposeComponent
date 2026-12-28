@@ -19,15 +19,17 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.unit.dp
+import com.example.jetpackcopmmposecomponent.R
 
 
 @Composable
-fun ButtonComposable(modifier: Modifier) {
+fun ButtonComposable() {
 
     Button(
         onClick = {},
-        modifier = modifier
+        modifier = Modifier
             .padding(20.dp)
         //.fillMaxWidth()
         ,
@@ -43,7 +45,7 @@ fun ButtonComposable(modifier: Modifier) {
         //  border = BorderStroke(2.dp, Color.Gray)
         border = BorderStroke(
             2.dp,
-            Brush.horizontalGradient(listOf(Color.Magenta, Color.Green, Color.Red))
+            Brush.horizontalGradient(listOf(colorResource(R.color.primary_color), Color.Green, Color.Red))
         ),
         // border = BorderStroke(2.dp, Brush.linearGradient(listOf(Color.Magenta, Color.Green, Color.Red)))
         // border = BorderStroke(2.dp, Brush.sweepGradient(listOf(Color.Magenta, Color.Green, Color.Red))),
