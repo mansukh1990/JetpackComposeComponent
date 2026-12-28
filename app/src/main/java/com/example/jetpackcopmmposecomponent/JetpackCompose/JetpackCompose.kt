@@ -21,6 +21,8 @@ import com.example.jetpackcopmmposecomponent.component.`19_icons`.ImageAndIcon
 import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldComposable
 import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldLayout
 import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldsLayout
+import com.example.jetpackcopmmposecomponent.component.`21_chips`.ChipsComposable
+import com.example.jetpackcopmmposecomponent.component.`21_chips`.FilterChipLayout
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
@@ -98,9 +100,9 @@ class JetpackCompose : ComponentActivity() {
             //ImageAndIcon()
             //TextFieldComposable()
             //TextFieldLayout()
-            TextFieldsLayout()
+            //TextFieldsLayout()
             //ChipsComposable()
-            //FilterChipLayout()
+            FilterChipLayout()
             //LazyColumnComposable()
             //LazyRowComposable()
             //LazyVerticalGridComposable()

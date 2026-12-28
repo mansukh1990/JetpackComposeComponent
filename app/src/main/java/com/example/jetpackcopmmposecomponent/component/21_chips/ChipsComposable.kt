@@ -36,13 +36,12 @@ import androidx.compose.ui.unit.dp
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun ChipsComposable(
-    modifier: Modifier = Modifier
 ) {
 
     Column(
     ) {
         AssistChip(
-            modifier = modifier,
+            modifier = Modifier,
             onClick = {},
             label = {
                 Text(
@@ -65,7 +64,7 @@ fun ChipsComposable(
         )
 
         Row(
-            modifier = modifier
+            modifier = Modifier
                 .fillMaxWidth()
                 .background(Color.Blue),
             horizontalArrangement = Arrangement.SpaceBetween
@@ -199,14 +198,14 @@ fun InputChipExample(
         selected = enabled,
         avatar = {
             Icon(
-                Icons.Filled.Person,
+                imageVector = Icons.Filled.Person,
                 contentDescription = "Localized description",
                 Modifier.size(InputChipDefaults.AvatarSize)
             )
         },
         trailingIcon = {
             Icon(
-                Icons.Default.Close,
+                imageVector = Icons.Default.Close,
                 contentDescription = "Localized description",
                 Modifier.size(InputChipDefaults.AvatarSize)
             )
