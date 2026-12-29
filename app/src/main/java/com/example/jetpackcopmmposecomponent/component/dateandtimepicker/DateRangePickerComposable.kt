@@ -16,7 +16,7 @@ import java.time.ZoneId
 @OptIn(ExperimentalMaterial3Api::class)
 @RequiresApi(Build.VERSION_CODES.O)
 @Composable
-fun DateRangePickerComposable(modifier: Modifier = Modifier) {
+fun DateRangePickerComposable() {
 
     val dateTime = LocalDateTime.now()
 
@@ -25,15 +25,14 @@ fun DateRangePickerComposable(modifier: Modifier = Modifier) {
         initialSelectedEndDateMillis = dateTime.toMills(),
         initialDisplayMode = DisplayMode.Picker,
         initialDisplayedMonthMillis = null,
-        yearRange = (2025..2026)
+        yearRange = (1947..2026)
     )
 
     DateRangePicker(
         state = dateRangePickerState,
         colors = DatePickerDefaults.colors(
             containerColor = Color.White,
-        ),
-        modifier = modifier
+        )
     )
 
 }

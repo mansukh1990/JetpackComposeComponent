@@ -11,16 +11,16 @@ import java.time.LocalDateTime
 
 @RequiresApi(Build.VERSION_CODES.O)
 @Composable
-fun DatePickerComposable(modifier: Modifier = Modifier) {
+fun DatePickerComposable() {
 
     val dataTime = LocalDateTime.now()
 
     val datePickerState = rememberDatePickerState(
-        yearRange = 2025..2026,
+        yearRange = 1947..2026,
         initialSelectedDateMillis = dataTime.toMills(),
         initialDisplayMode = DisplayMode.Picker,
         initialDisplayedMonthMillis = null
 
     )
-    DatePicker(state = datePickerState, modifier = modifier)
+    DatePicker(state = datePickerState)
 }

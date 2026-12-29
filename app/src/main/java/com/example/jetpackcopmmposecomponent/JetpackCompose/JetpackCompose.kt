@@ -18,12 +18,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.CustomTitleBar.CustomTitleBar
-import com.example.jetpackcopmmposecomponent.component.CustomToggleButton.CreateCustomToggleButton
-import com.example.jetpackcopmmposecomponent.component.CustomToggleButton.CustomToggleButton
-import com.example.jetpackcopmmposecomponent.component.LottieAnimation.LottieAnimationComposable
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
-import com.example.jetpackcopmmposecomponent.component.custom_dialog.ShowCustomDeleteDialog
+import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DatePickerComposable
+import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DateRangePickerComposable
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -137,8 +134,8 @@ class JetpackCompose : ComponentActivity() {
             //LazyVerticalStgGridComposable(modifier = modifier)
             //LazyHorizontalStgGridComposable(modifier = modifier)
             //TimePickerComposable(modifier = modifier)
-            //DateRangePickerComposable(modifier = modifier)
-            //DatePickerComposable(modifier = modifier)
+            DateRangePickerComposable()
+            //DatePickerComposable()
             //PickImageFromGallery()
             //PickImageFromCamera()
             //ShowSwitch(modifier = modifier)
@@ -147,7 +144,7 @@ class JetpackCompose : ComponentActivity() {
             //VerticalPagerScreen()
             //TabViewLayout(modifier = modifier)
             //CustomTitleBar()
-            CustomToggleButton()
+            //CustomToggleButton()
             //PasswordValidationScreen()
             //MultiplePhotoPickerFromGallery()
             //DrawingScreen()
