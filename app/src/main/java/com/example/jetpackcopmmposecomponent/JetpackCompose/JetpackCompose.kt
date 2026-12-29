@@ -18,8 +18,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.Canvas.DrawingScreen
+import com.example.jetpackcopmmposecomponent.component.LottieAnimation.LottieAnimationComposable
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
+import com.example.jetpackcopmmposecomponent.component.custom_dialog.ShowCustomDeleteDialog
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -145,7 +146,7 @@ class JetpackCompose : ComponentActivity() {
             //CustomTitleBar()
             //PasswordValidationScreen()
             //MultiplePhotoPickerFromGallery()
-            DrawingScreen()
+            //DrawingScreen()
             //SegmentedButtonsComposable()
             //OtpTextField
             //LottieAnimationComposable()
@@ -161,7 +162,7 @@ class JetpackCompose : ComponentActivity() {
             //NetworkScreen()
             //PullToRefresh()
             // VideoScreen()
-            //ShowCustomDeleteDialog()
+            ShowCustomDeleteDialog()
             //CustomProgressScreen()
             //LoadingDialogSscreen()
             //BadgeExample()

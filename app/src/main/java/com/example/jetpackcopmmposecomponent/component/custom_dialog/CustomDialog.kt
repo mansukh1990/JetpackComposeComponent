@@ -34,6 +34,7 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
@@ -50,21 +51,17 @@ fun ShowCustomDeleteDialog() {
     }
 
     if (showDialog) {
-        CustomDeleteDialog(
-            onYesClick = {
-                showDialog = false
-                Toast.makeText(context, "Yes click", Toast.LENGTH_SHORT).show()
-            },
-            onNoClick = {
-                showDialog = false
-                Toast.makeText(context, "No Click", Toast.LENGTH_SHORT).show()
-            }
-        )
+        CustomDeleteDialog(onYesClick = {
+            showDialog = false
+            Toast.makeText(context, "Yes click", Toast.LENGTH_SHORT).show()
+        }, onNoClick = {
+            showDialog = false
+            Toast.makeText(context, "No Click", Toast.LENGTH_SHORT).show()
+        })
     }
 
     Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center
+        modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center
     ) {
         Button(
             modifier = Modifier
@@ -73,7 +70,7 @@ fun ShowCustomDeleteDialog() {
             elevation = ButtonDefaults.buttonElevation(
                 defaultElevation = 0.dp
             ),
-            shape = RoundedCornerShape(20.dp),
+            shape = RoundedCornerShape(10.dp),
             border = BorderStroke(5.dp, Color.Red),
             colors = ButtonColors(
                 contentColor = Color.White,
@@ -84,25 +81,23 @@ fun ShowCustomDeleteDialog() {
             contentPadding = PaddingValues(vertical = 15.dp),
             onClick = {
                 showDialog = true
-            }
-        ) {
+            }) {
             Text(
-                text = "Show Dialog",
-                style = TextStyle(color = Color.White, fontSize = 12.sp)
+                text = "Show Dialog", style = TextStyle(color = Color.White, fontSize = 12.sp)
             )
         }
     }
 
 }
 
+@Preview
 @Composable
 fun CustomDeleteDialog(
     onYesClick: () -> Unit,
     onNoClick: () -> Unit,
 ) {
     Dialog(
-        onDismissRequest = {}
-    ) {
+        onDismissRequest = {}) {
         Box(
             modifier = Modifier.fillMaxWidth(),
         ) {
@@ -110,13 +105,10 @@ fun CustomDeleteDialog(
                 modifier = Modifier
                     .padding(top = 32.dp)
                     .fillMaxWidth()
-                    .background(color = Color.White, shape = RoundedCornerShape(size = 16.dp))
-                    .padding(18.dp),
-                verticalArrangement = Arrangement.spacedBy(
-                    space = 8.dp,
-                    alignment = Alignment.CenterVertically
-                ),
-                horizontalAlignment = Alignment.CenterHorizontally
+                    .background(color = Color.White, shape = RoundedCornerShape(size = 10.dp))
+                    .padding(18.dp), verticalArrangement = Arrangement.spacedBy(
+                    space = 8.dp, alignment = Alignment.CenterVertically
+                ), horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Spacer(modifier = Modifier.height(height = 16.dp))
                 //Title
@@ -136,18 +128,14 @@ fun CustomDeleteDialog(
                 )
                 //Yes Button
                 Button(
-                    modifier = Modifier.fillMaxWidth(),
-                    colors = ButtonDefaults.buttonColors(
+                    modifier = Modifier.fillMaxWidth(), colors = ButtonDefaults.buttonColors(
                         containerColor = colorResource(R.color.error_color)
-                    ),
-                    onClick = {
+                    ), shape = RoundedCornerShape(10.dp), onClick = {
                         onYesClick()
-                    }
-                ) {
+                    }) {
 
                     Text(
-                        text = "Yes, delete the item",
-                        color = Color.White
+                        text = "Yes, delete the item", color = Color.White
                     )
                 }
                 //No Button
@@ -156,20 +144,22 @@ fun CustomDeleteDialog(
                     colors = ButtonDefaults.buttonColors(
                         containerColor = Color.White
                     ),
+                    shape = RoundedCornerShape(10.dp),
                     border = BorderStroke(width = 1.dp, color = Color.Black),
                     onClick = {
                         onNoClick()
-                    }
-                ) {
+                    }) {
                     Text(
-                        text = "No, keep the item!",
-                        color = Color.Black
+                        text = "No, keep the item!", color = Color.Black
                     )
 
                 }
 
             }
             Icon(
+                painter = painterResource(R.drawable.ic_round_auto_delete_24),
+                contentDescription = "delete icon",
+                tint = colorResource(R.color.error_color),
                 modifier = Modifier
                     .background(
                         color = Color.White, shape = CircleShape
@@ -180,10 +170,7 @@ fun CustomDeleteDialog(
                         shape = CircleShape
                     )
                     .padding(16.dp)
-                    .align(alignment = Alignment.TopCenter),
-                painter = painterResource(R.drawable.ic_round_auto_delete_24),
-                contentDescription = "delete icon",
-                tint = colorResource(R.color.error_color)
+                    .align(alignment = Alignment.TopCenter)
             )
         }
     }

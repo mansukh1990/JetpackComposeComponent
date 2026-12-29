@@ -146,7 +146,9 @@ fun ButtonProgressBar(
 ) {
 
     Button(
-        onClick = { onClick() },
+        onClick = {
+            onClick()
+        },
         shape = RoundedCornerShape(4.dp),
         colors = ButtonDefaults.buttonColors(
             backgroundColor = Color(0xFF90C3DB),
