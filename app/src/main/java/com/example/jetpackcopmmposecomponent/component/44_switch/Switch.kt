@@ -42,9 +42,7 @@ fun SwitchExample() {
 @Composable
 fun ShowSwitch() {
 
-    val isChecked = remember {
-        mutableStateOf(true)
-    }
+    val isChecked = remember { mutableStateOf(true) }
 
     Switch(
         checked = isChecked.value,

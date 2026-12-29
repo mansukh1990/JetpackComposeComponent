@@ -3,6 +3,7 @@ package com.example.jetpackcopmmposecomponent.component.`29_topappbar`
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
@@ -29,19 +30,24 @@ import kotlinx.coroutines.launch
 
 
 @Composable
-fun TopAppBarCompo(modifier: Modifier = Modifier) {
+fun TopAppBarCompo() {
     Column(
-        verticalArrangement = Arrangement.Center
-    ) { }
+        modifier = Modifier.fillMaxSize(),
+        verticalArrangement = Arrangement.SpaceEvenly
+    ) {
+        TopAppBarComposable()
+        CenterAlignedTopAppBarComposable()
+        MediumTopAppBarComposable()
+    }
 }
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TopAppBarComposable(modifier: Modifier = Modifier) {
+fun TopAppBarComposable() {
     LargeTopAppBar(
-        modifier = modifier,
+        modifier = Modifier,
         title = {
             Text(
-                modifier = modifier.fillMaxWidth(),
+                modifier = Modifier.fillMaxWidth(),
                 text = "Home",
             )
         },

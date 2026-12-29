@@ -32,6 +32,8 @@ import com.example.jetpackcopmmposecomponent.component.`27_lazyhorizontalstagger
 import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxComposable
 import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxScreen
 import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxUi
+import com.example.jetpackcopmmposecomponent.component.`29_topappbar`.TopAppBarComp
+import com.example.jetpackcopmmposecomponent.component.`29_topappbar`.TopAppBarCompo
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
@@ -120,10 +122,11 @@ class JetpackCompose : ComponentActivity() {
             //LazyHorizontalStaggeredGridComposable()
             //CheckBoxScreen()
             //CheckBoxComposable()
-            CheckBoxUi()
+            //CheckBoxUi()
             //CheckboxMinimalExample()
             //CheckboxParentExamples()
             //TopAppBarComp()
+            TopAppBarCompo()
             //StarBucksNavigation()
             //ComposableBottomSheet()
             //ScaffoldComposable()

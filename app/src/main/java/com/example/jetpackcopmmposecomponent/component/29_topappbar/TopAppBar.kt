@@ -41,7 +41,7 @@ import com.example.jetpackcopmmposecomponent.component.`44_switch`.ShowSwitch
 import kotlinx.coroutines.launch
 import kotlinx.serialization.Serializable
 
-@SuppressLint("UnusedMaterial3ScaffoldPaddingParameter")
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TopAppBarComp() {
@@ -77,6 +77,7 @@ fun TopAppBarComp() {
                             navController.navigate(item.route)
                             scope.launch {
                                 drawerState.close()
+                                Log.e("TAG", "TopAppBarComp: ${drawerState.currentValue.toString()}")
                             }
                         }
                     )
@@ -149,21 +150,21 @@ fun TopAppBarComp() {
         },
         floatingActionButtonPosition = FabPosition.End,
     ) { paddingValues ->
-//        NavHost(
-//            navController = navController,
-//            startDestination = NavHome,
-//            modifier = Modifier.padding(paddingValues)
-//        ){
-//            composable<NavHome> {
-//                HomeScreen()
-//            }
-//            composable<NavProfile> {
-//                ProfileScreen()
-//            }
-//            composable <NavSettings>{
-//                SettingsScreen()
-//            }
-//        }
+        NavHost(
+            navController = navController,
+            startDestination = NavHome,
+            modifier = Modifier.padding(paddingValues)
+        ){
+            composable<NavHome> {
+                HomeScreen()
+            }
+            composable<NavProfile> {
+                ProfileScreen()
+            }
+            composable <NavSettings>{
+                SettingsScreen()
+            }
+        }
 
         ShowSwitch()
     }
