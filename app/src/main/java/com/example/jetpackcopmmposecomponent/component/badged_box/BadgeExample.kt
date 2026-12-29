@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.material.BadgedBox
 import androidx.compose.material.Button
 import androidx.compose.material.Icon
@@ -21,6 +22,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 
 @Composable
@@ -55,10 +57,15 @@ fun BadgeInteractiveExample() {
             badge = {
                 if (itemCount > 0) {
                     Badge(
+                        modifier = Modifier.size(20.dp),
                         containerColor = Color.Red,
                         contentColor = Color.White
                     ) {
-                        Text(text = "$itemCount", style = TextStyle(color = Color.White))
+                        Text(
+                            text = "$itemCount",
+                            style = TextStyle(color = Color.White),
+                            textAlign = TextAlign.Center
+                        )
                     }
                 }
             }
@@ -68,7 +75,8 @@ fun BadgeInteractiveExample() {
                 contentDescription = null
             )
         }
-        Button(onClick = {
+        Button(
+            onClick = {
             itemCount++
         }) {
             Text(text = "Add Item")
