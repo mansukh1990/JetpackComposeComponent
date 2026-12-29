@@ -19,6 +19,8 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.ExposedDropdownMenu.ExposedDropdownMenuComposable
+import com.example.jetpackcopmmposecomponent.component.ImageCarousel.ImageCarousel
+import com.example.jetpackcopmmposecomponent.component.MarqueeText.MarqueeTextLayout
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DatePickerComposable
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DateRangePickerComposable
@@ -133,7 +135,7 @@ class JetpackCompose : ComponentActivity() {
             //ProduceStateComposable(modifier = modifier)
             //DerivedStateComposable(modifier = modifier)
             //LazyListScreen()
-            ExposedDropdownMenuComposable()
+            //ExposedDropdownMenuComposable()
             //LazyVerticalStgGridComposable(modifier = modifier)
             //LazyHorizontalStgGridComposable(modifier = modifier)
             //TimePickerComposable()
@@ -163,6 +165,7 @@ class JetpackCompose : ComponentActivity() {
             //OverflowIndicator()
             //AdaptiveListDetailLayout()
             //ImageCarousel()
+            MarqueeTextLayout()
             //NetworkScreen()
             //PullToRefresh()
             // VideoScreen()

@@ -29,9 +29,10 @@ fun MarqueeTextLayout() {
             Text(
                 text = "This is marquee text and this text can animate from left to right",
                 modifier = Modifier
+                    .fillMaxWidth()
                     .padding(horizontal = 5.dp)
                     .basicMarquee(
-                        iterations = 5,
+                        iterations = Int.MAX_VALUE,
                         velocity = 300.dp
                     ),
                 fontSize = 22.sp
