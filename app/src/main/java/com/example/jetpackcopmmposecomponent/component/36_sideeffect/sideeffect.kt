@@ -32,7 +32,7 @@ import kotlinx.coroutines.launch
 import kotlin.random.Random
 
 @Composable
-fun SideEffectComposable(modifier: Modifier = Modifier) {
+fun SideEffectComposable() {
 
     var count by rememberSaveable { mutableIntStateOf(0) }
 

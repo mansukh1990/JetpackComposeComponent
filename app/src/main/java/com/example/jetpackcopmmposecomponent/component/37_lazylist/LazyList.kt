@@ -5,6 +5,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
@@ -22,9 +23,9 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
-fun LazyListScreen(modifier: Modifier = Modifier) {
+fun LazyListScreen() {
     Surface(
-        modifier = modifier.fillMaxSize()
+        modifier = Modifier.fillMaxSize().padding(10.dp)
     ) {
         var listState = rememberLazyListState()
         var coroutineScope = rememberCoroutineScope()
@@ -42,7 +43,7 @@ fun LazyListScreen(modifier: Modifier = Modifier) {
                 ) {
                     items(count = 20) {
                         Box(
-                            modifier
+                            Modifier
                                 .size(80.dp)
                                 .background(Color.Gray)
                         )
@@ -51,7 +52,7 @@ fun LazyListScreen(modifier: Modifier = Modifier) {
             }
             items(count = 20) {
                 Box(
-                    modifier
+                    Modifier
                         .size(80.dp)
                         .background(Color.Green)
                 )

@@ -38,7 +38,7 @@ import kotlinx.coroutines.launch
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 @Preview(showBackground = true, showSystemUi = true)
-fun ComposableBottomSheet(modifier: Modifier = Modifier) {
+fun ComposableBottomSheet() {
 
     var showBottomSheetDialog by remember { mutableStateOf(false) }
 
@@ -49,9 +49,10 @@ fun ComposableBottomSheet(modifier: Modifier = Modifier) {
     Box(
         modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center
     ) {
-        Button(onClick = {
-            showBottomSheetDialog = true
-        }) {
+        Button(
+            onClick = {
+                showBottomSheetDialog = true
+            }) {
             Text(
                 text = "Show Bottom Sheet"
             )
@@ -61,7 +62,8 @@ fun ComposableBottomSheet(modifier: Modifier = Modifier) {
         ModalBottomSheet(
             onDismissRequest = {
                 showBottomSheetDialog = false
-            }, sheetState = sheetState
+            },
+            sheetState = sheetState
         ) {
             Column(
                 modifier = Modifier
@@ -103,16 +105,13 @@ fun ComposableBottomSheet(modifier: Modifier = Modifier) {
                             sheetState.hide()
                             showBottomSheetDialog = false
                         }
-                    },
-                    modifier = Modifier.fillMaxWidth()
+                    }, modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        modifier = Modifier
-                            .padding(vertical = 8.dp),
+                        modifier = Modifier.padding(vertical = 8.dp),
                         text = "Close Bottom Sheet",
                         style = TextStyle(
-                            fontSize = 20.sp,
-                            fontWeight = FontWeight.Bold
+                            fontSize = 20.sp, fontWeight = FontWeight.Bold
                         )
                     )
                 }

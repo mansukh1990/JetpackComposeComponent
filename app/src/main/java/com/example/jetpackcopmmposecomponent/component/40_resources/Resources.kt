@@ -26,7 +26,7 @@ import androidx.compose.ui.unit.dp
 import com.example.jetpackcopmmposecomponent.R
 
 @Composable
-fun Resources(modifier: Modifier = Modifier) {
+fun Resources() {
     val smallPadding = dimensionResource(R.dimen.padding_small)
 
     LazyColumn(

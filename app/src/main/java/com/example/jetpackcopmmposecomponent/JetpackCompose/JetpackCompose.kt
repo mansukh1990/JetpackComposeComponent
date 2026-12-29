@@ -17,32 +17,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.jetpackcopmmposecomponent.component.`19_icons`.ImageAndIcon
-import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldComposable
-import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldLayout
-import com.example.jetpackcopmmposecomponent.component.`20_textfield`.TextFieldsLayout
-import com.example.jetpackcopmmposecomponent.component.`21_chips`.ChipsComposable
-import com.example.jetpackcopmmposecomponent.component.`21_chips`.FilterChipLayout
-import com.example.jetpackcopmmposecomponent.component.`22_lazycolumn`.LazyColumnComposable
-import com.example.jetpackcopmmposecomponent.component.`23_lazyrow`.LazyRowComposable
-import com.example.jetpackcopmmposecomponent.component.`24_lazyverticalgrid`.LazyVerticalGridComposable
-import com.example.jetpackcopmmposecomponent.component.`25_lazyhorizontalgrid`.LazyHorizontalGridComposable
-import com.example.jetpackcopmmposecomponent.component.`26_lazyverticalstaggeredgrid`.LazyVerticalStaggeredGridComposable
-import com.example.jetpackcopmmposecomponent.component.`27_lazyhorizontalstaggeredgrid`.LazyHorizontalStaggeredGridComposable
-import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxComposable
-import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxScreen
-import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxUi
-import com.example.jetpackcopmmposecomponent.component.`29_topappbar`.TopAppBarComp
-import com.example.jetpackcopmmposecomponent.component.`29_topappbar`.TopAppBarCompo
-import com.example.jetpackcopmmposecomponent.component.`31_scaffold`.ScaffoldComponent
-import com.example.jetpackcopmmposecomponent.component.`31_scaffold`.ScaffoldComposable
-import com.example.jetpackcopmmposecomponent.component.`33_naviationdrawer`.DetailedDrawerExample
-import com.example.jetpackcopmmposecomponent.component.`33_naviationdrawer`.NavigationDrawerComposable
-import com.example.jetpackcopmmposecomponent.component.`34_dialog`.AlertDialogScreen
-import com.example.jetpackcopmmposecomponent.component.`34_dialog`.DialogComposable
-import com.example.jetpackcopmmposecomponent.component.`34_dialog`.DialogScreen
-import com.example.jetpackcopmmposecomponent.component.`34_dialog`.alertDialog
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
+import com.example.jetpackcopmmposecomponent.component.`44_switch`.SwitchExample
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
@@ -143,7 +119,7 @@ class JetpackCompose : ComponentActivity() {
             //alertDialog()
             //DialogScreen()
             //AlertDialogScreen()
-            DialogComposable()
+            //DialogComposable()
             //BottomSheetComposable()
             //SideEffectComposable()
             //DisposableEffectComposable(modifier = modifier)
@@ -152,7 +128,7 @@ class JetpackCompose : ComponentActivity() {
             //RememberUpdateStateComposable(modifier = modifier)
             //ProduceStateComposable(modifier = modifier)
             //DerivedStateComposable(modifier = modifier)
-            //LazyListScreen(modifier = modifier)
+            //LazyListScreen()
             //ExposedDropdownMenuComposable(modifier = modifier)
             //LazyVerticalStgGridComposable(modifier = modifier)
             //LazyHorizontalStgGridComposable(modifier = modifier)
@@ -216,7 +192,7 @@ class JetpackCompose : ComponentActivity() {
             //Searchbar()
             //Slider()
             //SnackBarScreen()
-            //SwitchExample()
+            SwitchExample()
             //TimePickerComposables()
             //ClusterMapScreen()
         }

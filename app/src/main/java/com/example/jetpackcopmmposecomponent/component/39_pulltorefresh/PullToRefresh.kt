@@ -58,7 +58,7 @@ fun PullToRefresh() {
 }
 
 @Composable
-fun PullToRefreshBasic(modifier: Modifier = Modifier) {
+fun PullToRefreshBasic() {
     var items by remember {
         mutableStateOf(List(100) { "Item ${it + 1}" })
     }

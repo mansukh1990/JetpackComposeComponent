@@ -35,7 +35,7 @@ import androidx.compose.ui.semantics.traversalIndex
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun Searchbar(modifier: Modifier = Modifier) {
+fun Searchbar() {
 
     val textFieldState = rememberTextFieldState()
 
@@ -111,13 +111,11 @@ fun SimpleSearchBar(
     Box(
         modifier
             .fillMaxSize()
-            .semantics { isTraversalGroup = true }
     ) {
         SearchBar(
             shape = RoundedCornerShape(4.dp),
             modifier = Modifier
-                .align(Alignment.TopCenter)
-                .semantics { traversalIndex = 0f },
+                .align(Alignment.TopCenter),
             inputField = {
                 SearchBarDefaults.InputField(
                     query = textFieldState.text.toString(),
@@ -159,8 +157,7 @@ fun SimpleSearchBar(
             if (searchResults.isEmpty()) {
                 Box(
                     modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(16.dp),
+                        .fillMaxWidth(),
                     contentAlignment = Alignment.Center
                 ) {
 
