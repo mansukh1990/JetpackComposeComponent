@@ -1,6 +1,5 @@
 package com.example.jetpackcopmmposecomponent.component.`28_checkbox`
 
-//noinspection UsingMaterialAndMaterial3Libraries
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -83,7 +82,7 @@ fun CustomCheckBox() {
         Card(
             modifier = Modifier,
             elevation = CardDefaults.cardElevation(0.dp),
-            shape = RoundedCornerShape(8.dp),
+            shape = RoundedCornerShape(4.dp),
             colors = CardDefaults.cardColors(Color.White),
             border = BorderStroke(1.dp, Color.Black)
         ) {

@@ -49,13 +49,12 @@ fun CheckBoxScreen() {
 
 @Composable
 fun CustomCheckBox(
-    modifier: Modifier = Modifier,
     selected: Boolean,
     onCheckedChange: (Boolean) -> Unit
 ) {
 
     Box(
-        modifier
+        modifier = Modifier
             .background(
                 if (selected) Purple40 else Color.Transparent,
                 shape = RoundedCornerShape(8.dp)

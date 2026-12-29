@@ -3,6 +3,7 @@ package com.example.jetpackcopmmposecomponent.component.`28_checkbox`
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CheckboxDefaults
@@ -25,7 +26,10 @@ fun CheckBoxComposable(modifier: Modifier = Modifier) {
 
     var checked by remember { mutableStateOf(false) }
 
-    Column {
+    Column(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
         Checkbox(
             modifier = modifier,
             checked = checked,
@@ -37,13 +41,15 @@ fun CheckBoxComposable(modifier: Modifier = Modifier) {
                 uncheckedBoxColor = Color.Transparent,
                 checkedBorderColor = Color.Green,
                 uncheckedBorderColor = Color.Green,
-                checkedCheckmarkColor = Color.Red,
+                checkedCheckmarkColor = Color.White,
                 uncheckedCheckmarkColor = Color.Red
             )
         )
         CheckboxMinimalExample()
         Spacer(Modifier.height(20.dp))
         CheckboxParentExample()
+        Spacer(Modifier.height(40.dp))
+        CheckboxParentExamples()
     }
 }
 
@@ -54,17 +60,17 @@ fun CheckboxMinimalExample() {
     Row(
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(
-            "Minimal checkbox"
-        )
         Checkbox(
             checked = checked,
             onCheckedChange = { checked = it }
         )
+        Text(
+            "Accept the privacy and policy"
+        )
     }
 
     Text(
-        if (checked) "Checkbox is checked" else "Checkbox is unchecked"
+        if (checked) "You accepted the privacy and policy" else "You didn't accept the privacy and policy"
     )
 }
 
@@ -118,26 +124,6 @@ fun CheckboxParentExample() {
     if (childCheckedStates.all { it }) {
         Text("All options selected")
     }
-}
-
-
-@Composable
-fun CheckboxMinimalExample(modifier: Modifier = Modifier) {
-    var checked by remember { mutableStateOf(true) }
-
-    Row(
-        verticalAlignment = Alignment.CenterVertically
-    ) {
-        Text("Minimal checkbox")
-        Checkbox(
-            checked = checked,
-            onCheckedChange = {
-                checked = it
-            }
-        )
-    }
-    Text(if (checked) "Checkbox is checked" else "Checkbox is unchecked")
-
 }
 
 @Composable

@@ -1,7 +1,9 @@
 package com.example.jetpackcopmmposecomponent.component.`22_lazycolumn`
 
+import android.widget.Toast
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -24,6 +26,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
@@ -34,6 +37,8 @@ import androidx.compose.ui.unit.sp
 @Composable
 fun LazyColumnComposable(modifier: Modifier = Modifier) {
 
+    val context = LocalContext.current
+
     LazyColumn(
         modifier = Modifier,
         contentPadding = PaddingValues(10.dp),
@@ -41,7 +46,11 @@ fun LazyColumnComposable(modifier: Modifier = Modifier) {
         reverseLayout = false
     ) {
         items(cricketPlayerList) { it ->
-            CricketerItem(name = it.name, color = it.color)
+            CricketerItem(name = it.name,
+                color = it.color,
+                onClick = {
+                    Toast.makeText(context, it.name, Toast.LENGTH_SHORT).show()
+                })
 
 
         }
@@ -51,7 +60,8 @@ fun LazyColumnComposable(modifier: Modifier = Modifier) {
 @Composable
 fun CricketerItem(
     name: String,
-    color: Color
+    color: Color,
+    onClick: () -> Unit = {}
 ) {
     Surface(
         modifier = Modifier
@@ -59,6 +69,9 @@ fun CricketerItem(
             .shadow(
                 elevation = 10.dp,
                 shape = RoundedCornerShape(15.dp), spotColor = color
+            )
+            .clickable(
+                onClick = onClick
             ),
         color = Color.White,
         shadowElevation = 10.dp,

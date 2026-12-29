@@ -31,11 +31,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun LazyHorizontalGridComposable(modifier: Modifier = Modifier) {
+fun LazyHorizontalGridComposable() {
 
     LazyHorizontalGrid (
-        modifier = modifier,
-        rows = GridCells.Fixed(5),
+        modifier = Modifier,
+        rows = GridCells.Fixed(2),
        //  rows = GridCells.FixedSize(180.dp),
        // rows = GridCells.Adaptive(100.dp),
         contentPadding = PaddingValues(6.dp),
@@ -52,12 +52,11 @@ fun LazyHorizontalGridComposable(modifier: Modifier = Modifier) {
 
 @Composable
 fun CricketerItem1(
-    modifier: Modifier = Modifier,
-    name: String = "Sachin",
-    color: Color = Color.Blue
+    name: String ,
+    color: Color
 ) {
     Surface(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
             .shadow(
                 elevation = 10.dp,
@@ -73,7 +72,7 @@ fun CricketerItem1(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Icon(
-                modifier = modifier
+                modifier = Modifier
                     .size(40.dp)
                     .padding(start = 10.dp)
                     .clip(CircleShape)
@@ -83,7 +82,7 @@ fun CricketerItem1(
                 tint = Color.White
             )
             Text(
-                modifier = modifier.padding(10.dp),
+                modifier = Modifier.padding(10.dp),
                 text = name,
                 style = TextStyle(
                     fontSize = 30.sp,

@@ -36,10 +36,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun LazyVerticalStaggeredGridComposable(modifier: Modifier = Modifier) {
+fun LazyVerticalStaggeredGridComposable() {
 
     LazyVerticalStaggeredGrid(
-        modifier = modifier,
+        modifier = Modifier,
         columns = StaggeredGridCells.Fixed(2),
         //  columns = StaggeredGridCells.FixedSize(180.dp),
         // columns = StaggeredGridCells.Adaptive(100.dp),

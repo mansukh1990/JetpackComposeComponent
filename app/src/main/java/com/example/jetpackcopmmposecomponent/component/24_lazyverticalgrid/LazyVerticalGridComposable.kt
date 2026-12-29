@@ -32,11 +32,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun LazyVerticalGridComposable(modifier: Modifier = Modifier) {
+fun LazyVerticalGridComposable() {
 
     LazyVerticalGrid(
-        modifier = modifier,
-        columns = GridCells.Fixed(3),
+        modifier = Modifier,
+        columns = GridCells.Fixed(2),
        // columns = GridCells.FixedSize(180.dp),
         //columns = GridCells.Adaptive(100.dp),
         contentPadding = PaddingValues(6.dp),
@@ -45,8 +45,6 @@ fun LazyVerticalGridComposable(modifier: Modifier = Modifier) {
     ) {
         items(cricketPlayerList) { it ->
             CricketerItem(name = it.name, color = it.color)
-
-
         }
     }
 }
@@ -54,12 +52,11 @@ fun LazyVerticalGridComposable(modifier: Modifier = Modifier) {
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun CricketerItem(
-    modifier: Modifier = Modifier,
     name: String = "Sachin",
     color: Color = Color.Blue
 ) {
     Surface(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
             .shadow(
                 elevation = 10.dp,
@@ -75,7 +72,7 @@ fun CricketerItem(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Icon(
-                modifier = modifier
+                modifier = Modifier
                     .size(40.dp)
                     .padding(start = 10.dp)
                     .clip(CircleShape)
@@ -85,7 +82,7 @@ fun CricketerItem(
                 tint = Color.White
             )
             Text(
-                modifier = modifier.padding(10.dp),
+                modifier = Modifier.padding(10.dp),
                 text = name,
                 style = TextStyle(
                     fontSize = 30.sp,

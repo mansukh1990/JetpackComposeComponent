@@ -35,9 +35,9 @@ fun LazyHorizontalStaggeredGridComposable(modifier: Modifier = Modifier) {
 
     LazyHorizontalStaggeredGrid (
         modifier = modifier,
-        //rows = StaggeredGridCells.Fixed(2),
+        rows = StaggeredGridCells.Fixed(2),
         //  rows = StaggeredGridCells.FixedSize(180.dp),
-         rows = StaggeredGridCells.Adaptive(100.dp),
+        //rows = StaggeredGridCells.Adaptive(100.dp),
         contentPadding = PaddingValues(6.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
         horizontalItemSpacing = 10.dp
@@ -52,12 +52,11 @@ fun LazyHorizontalStaggeredGridComposable(modifier: Modifier = Modifier) {
 
 @Composable
 fun CricketerItem1(
-    modifier: Modifier = Modifier,
     name: String = "Sachin",
     color: Color = Color.Blue
 ) {
     Surface(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxWidth()
             .shadow(
                 elevation = 10.dp,
@@ -73,7 +72,7 @@ fun CricketerItem1(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Icon(
-                modifier = modifier
+                modifier = Modifier
                     .size(40.dp)
                     .padding(start = 10.dp)
                     .clip(CircleShape)
@@ -83,7 +82,7 @@ fun CricketerItem1(
                 tint = Color.White
             )
             Text(
-                modifier = modifier.padding(10.dp),
+                modifier = Modifier.padding(10.dp),
                 text = name,
                 style = TextStyle(
                     fontSize = 30.sp,

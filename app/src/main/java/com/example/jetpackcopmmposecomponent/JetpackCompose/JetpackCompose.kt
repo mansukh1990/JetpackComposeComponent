@@ -25,6 +25,13 @@ import com.example.jetpackcopmmposecomponent.component.`21_chips`.ChipsComposabl
 import com.example.jetpackcopmmposecomponent.component.`21_chips`.FilterChipLayout
 import com.example.jetpackcopmmposecomponent.component.`22_lazycolumn`.LazyColumnComposable
 import com.example.jetpackcopmmposecomponent.component.`23_lazyrow`.LazyRowComposable
+import com.example.jetpackcopmmposecomponent.component.`24_lazyverticalgrid`.LazyVerticalGridComposable
+import com.example.jetpackcopmmposecomponent.component.`25_lazyhorizontalgrid`.LazyHorizontalGridComposable
+import com.example.jetpackcopmmposecomponent.component.`26_lazyverticalstaggeredgrid`.LazyVerticalStaggeredGridComposable
+import com.example.jetpackcopmmposecomponent.component.`27_lazyhorizontalstaggeredgrid`.LazyHorizontalStaggeredGridComposable
+import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxComposable
+import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxScreen
+import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxUi
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
@@ -106,13 +113,14 @@ class JetpackCompose : ComponentActivity() {
             //ChipsComposable()
             //FilterChipLayout()
             //LazyColumnComposable()
-            LazyRowComposable()
+            //LazyRowComposable()
             //LazyVerticalGridComposable()
             //LazyHorizontalGridComposable()
             //LazyVerticalStaggeredGridComposable()
             //LazyHorizontalStaggeredGridComposable()
+            //CheckBoxScreen()
             //CheckBoxComposable()
-            //CheckBoxUi()
+            CheckBoxUi()
             //CheckboxMinimalExample()
             //CheckboxParentExamples()
             //TopAppBarComp()
