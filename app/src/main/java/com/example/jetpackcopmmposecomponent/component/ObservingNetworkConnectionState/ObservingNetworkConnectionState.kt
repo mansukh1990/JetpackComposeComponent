@@ -83,6 +83,9 @@ fun Context.observeConnectivityAsFlow(): Flow<NetworkConnectionState> = callback
 
     val networkRequest = NetworkRequest.Builder()
         .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+        .addCapability(NetworkCapabilities.TRANSPORT_WIFI)
+        .addCapability(NetworkCapabilities.TRANSPORT_CELLULAR)
+        .addCapability(NetworkCapabilities.TRANSPORT_ETHERNET)
         .build()
 
     connectivityManager.registerNetworkCallback(networkRequest, callback)
