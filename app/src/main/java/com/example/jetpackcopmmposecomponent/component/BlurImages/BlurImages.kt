@@ -58,7 +58,7 @@ fun BlurImages() {
             Image(
                 painter = painterResource(id = image.image),
                 contentDescription = null,
-                contentScale = ContentScale.Crop,
+                contentScale = ContentScale.Fit,
                 modifier = Modifier
                     .size(200.dp)
                     .blur(radius = blurRadiusAnimation)
