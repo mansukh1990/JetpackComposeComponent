@@ -22,6 +22,7 @@ import com.example.jetpackcopmmposecomponent.component.ExposedDropdownMenu.Expos
 import com.example.jetpackcopmmposecomponent.component.ImageCarousel.ImageCarousel
 import com.example.jetpackcopmmposecomponent.component.MLKitDocumentScanner.MLKitDocumentScanner
 import com.example.jetpackcopmmposecomponent.component.MarqueeText.MarqueeTextLayout
+import com.example.jetpackcopmmposecomponent.component.OtpTextfield.OtpTextField
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DatePickerComposable
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DateRangePickerComposable
@@ -155,11 +156,11 @@ class JetpackCompose : ComponentActivity() {
             //MultiplePhotoPickerFromGallery()
             //DrawingScreen()
             //SegmentedButtonsComposable()
-            //OtpTextField
+            OtpTextField()
             //LottieAnimationComposable()
             //ImageLoaderComposable()
             //ImageForCoilComposable()
-            MLKitDocumentScanner()
+            //MLKitDocumentScanner()
             //RemoveItemsBySwiping()
             //BlurImages()
             //SharedElementTransition()
