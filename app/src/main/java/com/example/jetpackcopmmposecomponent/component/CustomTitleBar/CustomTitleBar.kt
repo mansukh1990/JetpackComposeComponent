@@ -43,8 +43,8 @@ fun CustomTitleBar() {
                         color = Color.Transparent
                     ),
                 shape = RoundedCornerShape(
-                    topStart = 8.dp,
-                    topEnd = 8.dp
+                    topStart = 4.dp,
+                    topEnd = 4.dp
                 ),
                 border = BorderStroke(1.dp, Color.Gray)
             ) {
