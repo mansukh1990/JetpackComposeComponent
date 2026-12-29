@@ -19,6 +19,8 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.CustomTitleBar.CustomTitleBar
+import com.example.jetpackcopmmposecomponent.component.CustomToggleButton.CreateCustomToggleButton
+import com.example.jetpackcopmmposecomponent.component.CustomToggleButton.CustomToggleButton
 import com.example.jetpackcopmmposecomponent.component.LottieAnimation.LottieAnimationComposable
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.component.custom_dialog.ShowCustomDeleteDialog
@@ -144,7 +146,8 @@ class JetpackCompose : ComponentActivity() {
             //HorizontalPagerScreen()
             //VerticalPagerScreen()
             //TabViewLayout(modifier = modifier)
-            CustomTitleBar()
+            //CustomTitleBar()
+            CustomToggleButton()
             //PasswordValidationScreen()
             //MultiplePhotoPickerFromGallery()
             //DrawingScreen()

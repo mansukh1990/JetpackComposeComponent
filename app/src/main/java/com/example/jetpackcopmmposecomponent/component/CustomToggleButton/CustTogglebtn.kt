@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.runtime.Composable
@@ -20,36 +19,37 @@ import com.example.jetpackcopmmposecomponent.ui.theme.LightPink
 
 @Composable
 fun CustomToggleButton(
-    selected:Boolean,
-    onChangeValue:(Boolean)->Unit
+    selected: Boolean,
+    onChangeValue: (Boolean) -> Unit
 ) {
-    Card (
+    Card(
         modifier = Modifier.width(50.dp),
         elevation = CardDefaults.cardElevation(),
         shape = CircleShape
     ) {
-        Box(modifier = Modifier
-            .background(
-                if (selected) DarkPink else LightPink
-            )
-            .clickable {
-                onChangeValue(!selected)
-            },
-            contentAlignment = if(selected) Alignment.TopEnd else Alignment.TopStart
-        ){
-            CustomCheck(Modifier.padding(5.dp))
+        Box(
+            modifier = Modifier
+                .background(
+                    if (selected) DarkPink else LightPink
+                )
+                .clickable {
+                    onChangeValue(!selected)
+                },
+            contentAlignment = if (selected) Alignment.TopEnd else Alignment.TopStart
+        ) {
+            CustomCheck()
         }
     }
 }
 
 
 @Composable
-fun CustomCheck(
-    modifier: Modifier
-) {
+fun CustomCheck() {
 
     Card(
-        modifier = modifier.size(20.dp),
+        modifier = Modifier
+            .size(20.dp)
+            .padding(5.dp),
         elevation = CardDefaults.cardElevation(),
         shape = CircleShape
     ) {

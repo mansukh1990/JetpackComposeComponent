@@ -148,7 +148,7 @@ fun CreateCustomToggleButton(
                 },
             contentAlignment = if(selected) TopEnd else TopStart
         ) {
-            CustomToggleButtons(Modifier.padding(5.dp))
+            CustomToggleButtons()
 
         }
     }
@@ -157,13 +157,12 @@ fun CreateCustomToggleButton(
 }
 
 @Composable
-fun CustomToggleButtons(
-    modifier: Modifier
-) {
+fun CustomToggleButtons() {
 
     Card(
-        modifier = modifier
-            .size(20.dp),
+        modifier = Modifier
+            .size(20.dp)
+            .padding(5.dp),
         elevation = CardDefaults.cardElevation(0.dp),
         shape = CircleShape,
 
