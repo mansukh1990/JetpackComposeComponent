@@ -25,14 +25,14 @@ import androidx.compose.ui.unit.dp
 
 @OptIn(ExperimentalMaterialApi::class, ExperimentalMaterial3Api::class)
 @Composable
-fun ExposedDropdownMenuComposable(modifier: Modifier = Modifier) {
+fun ExposedDropdownMenuComposable() {
 
     var isExpanded by remember { mutableStateOf(false) }
 
     var gender by remember { mutableStateOf("") }
 
     Box(
-        modifier = modifier.fillMaxSize(),
+        modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
     ) {
         ExposedDropdownMenuBox(
@@ -46,6 +46,9 @@ fun ExposedDropdownMenuComposable(modifier: Modifier = Modifier) {
                 onValueChange = {
 
                 },
+                placeholder = {
+                    Text("Select Gender")
+                },
                 readOnly = true,
                 trailingIcon = {
                     ExposedDropdownMenuDefaults.TrailingIcon(expanded = isExpanded)
@@ -57,7 +60,7 @@ fun ExposedDropdownMenuComposable(modifier: Modifier = Modifier) {
                     unfocusedContainerColor = Color.Transparent,
                     disabledContainerColor = Color.Transparent
                 ),
-                modifier = modifier
+                modifier = Modifier
                     .menuAnchor(
                         type = ExposedDropdownMenuAnchorType.PrimaryNotEditable,
                         enabled = true
