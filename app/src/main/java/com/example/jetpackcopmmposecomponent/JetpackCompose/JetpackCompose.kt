@@ -21,6 +21,8 @@ import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DatePickerComposable
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DateRangePickerComposable
+import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.TimePickerComposable
+import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.TimePickerComposables
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -133,8 +135,8 @@ class JetpackCompose : ComponentActivity() {
             //ExposedDropdownMenuComposable(modifier = modifier)
             //LazyVerticalStgGridComposable(modifier = modifier)
             //LazyHorizontalStgGridComposable(modifier = modifier)
-            //TimePickerComposable(modifier = modifier)
-            DateRangePickerComposable()
+            //TimePickerComposable()
+            //DateRangePickerComposable()
             //DatePickerComposable()
             //PickImageFromGallery()
             //PickImageFromCamera()
@@ -195,7 +197,7 @@ class JetpackCompose : ComponentActivity() {
             //Slider()
             //SnackBarScreen()
             //SwitchExample()
-            //TimePickerComposables()
+            TimePickerComposables()
             //ClusterMapScreen()
         }
 

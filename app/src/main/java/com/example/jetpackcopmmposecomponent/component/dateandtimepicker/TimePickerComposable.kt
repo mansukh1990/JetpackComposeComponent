@@ -34,7 +34,7 @@ import java.util.Calendar
 @RequiresApi(Build.VERSION_CODES.O)
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TimePickerComposable(modifier: Modifier = Modifier) {
+fun TimePickerComposable() {
 
     val dateTime = LocalDateTime.now()
 
@@ -44,10 +44,16 @@ fun TimePickerComposable(modifier: Modifier = Modifier) {
             is24Hour = true
         )
 
-    TimePicker(
-        state = timePickerState,
-        modifier = modifier
-    )
+    Box(
+        modifier = Modifier
+            .fillMaxSize(),
+        contentAlignment = Alignment.Center
+    ) {
+        TimePicker(
+            state = timePickerState
+        )
+    }
+
 
 }
 
@@ -134,6 +140,7 @@ fun TimePickerDialog(
 
 @Composable
 fun TimePickerComposables() {
+
     val context = LocalContext.current
 
     var showTimePicker by remember { mutableStateOf(false) }
