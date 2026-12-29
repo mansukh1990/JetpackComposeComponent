@@ -104,7 +104,7 @@ fun DialogComposable() {
                 dismissOnBackPress = false,
                 dismissOnClickOutside = false,
                 usePlatformDefaultWidth = false,
-                decorFitsSystemWindows = false
+                decorFitsSystemWindows = true
             ),
             content = {
                 TextButton(

@@ -35,7 +35,8 @@ fun alertDialog() {
 
     var isShowingDialog by remember { mutableStateOf(false) }
 
-    Button(onClick = {
+    Button(
+        onClick = {
         isShowingDialog = true
     }) {
         Text(text = "showDialog")

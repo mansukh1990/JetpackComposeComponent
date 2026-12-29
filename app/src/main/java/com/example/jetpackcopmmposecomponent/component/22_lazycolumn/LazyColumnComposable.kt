@@ -40,7 +40,7 @@ fun LazyColumnComposable(modifier: Modifier = Modifier) {
     val context = LocalContext.current
 
     LazyColumn(
-        modifier = Modifier,
+        modifier = modifier,
         contentPadding = PaddingValues(10.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
         reverseLayout = false
@@ -49,7 +49,7 @@ fun LazyColumnComposable(modifier: Modifier = Modifier) {
             CricketerItem(name = it.name,
                 color = it.color,
                 onClick = {
-                    Toast.makeText(context, it.name, Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, "Player name is :${it.name}", Toast.LENGTH_SHORT).show()
                 })
 
 

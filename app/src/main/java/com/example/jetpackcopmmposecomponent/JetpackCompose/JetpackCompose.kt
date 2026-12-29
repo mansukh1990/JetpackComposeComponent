@@ -34,6 +34,14 @@ import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxScr
 import com.example.jetpackcopmmposecomponent.component.`28_checkbox`.CheckBoxUi
 import com.example.jetpackcopmmposecomponent.component.`29_topappbar`.TopAppBarComp
 import com.example.jetpackcopmmposecomponent.component.`29_topappbar`.TopAppBarCompo
+import com.example.jetpackcopmmposecomponent.component.`31_scaffold`.ScaffoldComponent
+import com.example.jetpackcopmmposecomponent.component.`31_scaffold`.ScaffoldComposable
+import com.example.jetpackcopmmposecomponent.component.`33_naviationdrawer`.DetailedDrawerExample
+import com.example.jetpackcopmmposecomponent.component.`33_naviationdrawer`.NavigationDrawerComposable
+import com.example.jetpackcopmmposecomponent.component.`34_dialog`.AlertDialogScreen
+import com.example.jetpackcopmmposecomponent.component.`34_dialog`.DialogComposable
+import com.example.jetpackcopmmposecomponent.component.`34_dialog`.DialogScreen
+import com.example.jetpackcopmmposecomponent.component.`34_dialog`.alertDialog
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
@@ -126,12 +134,16 @@ class JetpackCompose : ComponentActivity() {
             //CheckboxMinimalExample()
             //CheckboxParentExamples()
             //TopAppBarComp()
-            TopAppBarCompo()
+            //TopAppBarCompo()
+            //ScaffoldComponent()
+            //ScaffoldComposable()
             //StarBucksNavigation()
             //ComposableBottomSheet()
-            //ScaffoldComposable()
             //NavigationDrawerComposable()
-            //DialogComposable()
+            //alertDialog()
+            //DialogScreen()
+            //AlertDialogScreen()
+            DialogComposable()
             //BottomSheetComposable()
             //SideEffectComposable()
             //DisposableEffectComposable(modifier = modifier)

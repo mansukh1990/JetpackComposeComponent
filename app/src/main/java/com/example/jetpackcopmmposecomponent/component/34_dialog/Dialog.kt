@@ -18,6 +18,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import androidx.window.WindowProperties
 
 @Composable
 fun DialogScreen() {
@@ -83,6 +85,7 @@ fun AlertDialogScreen() {
             title = {
                 Text(text = "Dialog Box")
             },
+            properties = DialogProperties(),
             text = {
                 Text(text = "This is a dialog box content")
             },
