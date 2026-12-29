@@ -58,6 +58,10 @@ private fun networkCallback(callback: (NetworkConnectionState) -> Unit): Connect
             callback(NetworkConnectionState.Available)
         }
 
+        override fun onLost(network: Network) {
+            callback(NetworkConnectionState.Unavailable)
+        }
+
         override fun onUnavailable() {
             callback(NetworkConnectionState.Unavailable)
         }
@@ -65,10 +69,13 @@ private fun networkCallback(callback: (NetworkConnectionState) -> Unit): Connect
 
 fun getCurrentConnectivityState(connectivityManager: ConnectivityManager): NetworkConnectionState {
     val network = connectivityManager.activeNetwork
+    val capabilities = connectivityManager.getNetworkCapabilities(network)
 
-    val isConnected = connectivityManager
-        .getNetworkCapabilities(network)
-        ?.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) ?: false
+    val isConnected = capabilities != null &&
+            capabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) &&
+            (capabilities.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR) ||
+                    capabilities.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) ||
+                    capabilities.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET))
 
     return if (isConnected) NetworkConnectionState.Available else NetworkConnectionState.Unavailable
 }
@@ -83,9 +90,9 @@ fun Context.observeConnectivityAsFlow(): Flow<NetworkConnectionState> = callback
 
     val networkRequest = NetworkRequest.Builder()
         .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
-        .addCapability(NetworkCapabilities.TRANSPORT_WIFI)
-        .addCapability(NetworkCapabilities.TRANSPORT_CELLULAR)
-        .addCapability(NetworkCapabilities.TRANSPORT_ETHERNET)
+        .addTransportType(NetworkCapabilities.TRANSPORT_WIFI)
+        .addTransportType(NetworkCapabilities.TRANSPORT_CELLULAR)
+        .addTransportType(NetworkCapabilities.TRANSPORT_ETHERNET)
         .build()
 
     connectivityManager.registerNetworkCallback(networkRequest, callback)
