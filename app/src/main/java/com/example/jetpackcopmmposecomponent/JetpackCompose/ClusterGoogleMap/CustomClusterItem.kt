@@ -7,7 +7,7 @@ class CustomClusterItem(
     private val lat: Double,
     private val lng: Double,
     private val title : String,
-    private val snippet: String
+    private val snippet: String = "Lat: $lat, Lng: $lng"
 ): ClusterItem {
 
     private val position = LatLng(lat,lng)

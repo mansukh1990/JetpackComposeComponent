@@ -17,5 +17,7 @@ class CustomClusterRenderer(
         markerOptions: MarkerOptions
     ) {
         markerOptions.title(item.title)
+        markerOptions.snippet("${item.snippet} (${item.position.latitude}, ${item.position.longitude})")
+        markerOptions.position(item.position)
     }
 }

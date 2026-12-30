@@ -17,10 +17,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.jetpackcopmmposecomponent.JetpackCompose.ClusterGoogleMap.ClusterMapScreen
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.SpannableText.SpannableTextLayout
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
-import com.example.jetpackcopmmposecomponent.component.tabview.TabViewLayout
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -145,7 +144,7 @@ class JetpackCompose : ComponentActivity() {
             //HorizontalPagerScreen()
             //VerticalPagerScreen()
             //TabViewLayout()
-            SpannableTextLayout()
+            //SpannableTextLayout()
             //CustomTitleBar()
             //CustomToggleButton()
             //PasswordValidationScreen()
@@ -199,7 +198,7 @@ class JetpackCompose : ComponentActivity() {
             //SnackBarScreen()
             //SwitchExample()
             //TimePickerComposables()
-            //ClusterMapScreen()
+            ClusterMapScreen()
         }
 
     }
