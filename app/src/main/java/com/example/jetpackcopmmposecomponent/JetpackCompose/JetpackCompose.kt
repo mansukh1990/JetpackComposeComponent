@@ -18,9 +18,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.RadioButton.RadioButtonLayout
+import com.example.jetpackcopmmposecomponent.component.RemoveItemsBySwiping.RemoveItemsBySwiping
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
-import com.example.jetpackcopmmposecomponent.component.radiobuton.RadioButtonSingleSelection
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -141,7 +140,7 @@ class JetpackCompose : ComponentActivity() {
             //ShowSwitch(modifier = modifier)
             //RadioButton()
             //RadioButtonSingleSelection()
-            RadioButtonLayout()
+            //RadioButtonLayout()
             //HorizontalPagerScreen()
             //VerticalPagerScreen()
             //TabViewLayout(modifier = modifier)
@@ -156,7 +155,7 @@ class JetpackCompose : ComponentActivity() {
             //ImageLoaderComposable()
             //ImageForCoilComposable()
             //MLKitDocumentScanner()
-            //RemoveItemsBySwiping()
+            RemoveItemsBySwiping()
             //BlurImages()
             //SharedElementTransition()
             //OverflowIndicator()
