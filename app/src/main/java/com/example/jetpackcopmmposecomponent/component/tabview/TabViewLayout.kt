@@ -22,14 +22,14 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalPagerApi::class)
 @Composable
-fun TabViewLayout(modifier: Modifier) {
+fun TabViewLayout() {
 
     val pagesState = rememberPagerState()
     val currentPage = pagesState.currentPage
     val scope = rememberCoroutineScope()
 
     Column(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxSize()
     ) {
         TabRow(

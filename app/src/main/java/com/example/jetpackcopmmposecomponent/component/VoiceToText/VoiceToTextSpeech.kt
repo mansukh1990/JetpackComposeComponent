@@ -59,7 +59,8 @@ class VoiceToTextSpeech : ComponentActivity() {
                     modifier = Modifier
                         .fillMaxSize(),
                     floatingActionButton = {
-                        FloatingActionButton(onClick = {
+                        FloatingActionButton(
+                            onClick = {
                             if (state.isSpeaking) {
                                 voiceToTextParser.stopListening()
                             } else {

@@ -18,8 +18,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.RemoveItemsBySwiping.RemoveItemsBySwiping
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
+import com.example.jetpackcopmmposecomponent.component.tabview.TabViewLayout
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -143,7 +143,7 @@ class JetpackCompose : ComponentActivity() {
             //RadioButtonLayout()
             //HorizontalPagerScreen()
             //VerticalPagerScreen()
-            //TabViewLayout(modifier = modifier)
+            TabViewLayout()
             //CustomTitleBar()
             //CustomToggleButton()
             //PasswordValidationScreen()
@@ -155,7 +155,7 @@ class JetpackCompose : ComponentActivity() {
             //ImageLoaderComposable()
             //ImageForCoilComposable()
             //MLKitDocumentScanner()
-            RemoveItemsBySwiping()
+            //RemoveItemsBySwiping()
             //BlurImages()
             //SharedElementTransition()
             //OverflowIndicator()

@@ -21,11 +21,6 @@
         <activity
             android:name=".JetpackCompose.JetpackCompose"
             android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
 
         </activity>
         <activity
@@ -36,7 +31,13 @@
             android:exported="false" />
         <activity
             android:name=".component.VoiceToText.VoiceToTextSpeech"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
 
         <activity
             android:name=".component.navigationcomposable.ui.NavigationComposableActivity"
