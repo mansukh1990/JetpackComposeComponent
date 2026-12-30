@@ -34,26 +34,27 @@ fun RadioButton() {
         modifier = Modifier
             .fillMaxSize()
             .padding(30.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
+        horizontalAlignment = Alignment.Start,
         verticalArrangement = Arrangement.Center
     ) {
-        Row(
+        Column(
             modifier = Modifier.fillMaxWidth()
         ) {
 
             genderList.forEach {
                 Row {
-                    Text(
-                        text = it,
-                        modifier = Modifier
-                            .align(Alignment.CenterVertically)
-                    )
                     RadioButton(
-                        selected = genderState == it, onClick = {
+                        selected = genderState == it,
+                        onClick = {
                             genderState = it
-                        }, colors = RadioButtonDefaults.colors(
+                        },
+                        colors = RadioButtonDefaults.colors(
                             selectedColor = Color.Green
                         )
+                    )
+                    Text(
+                        text = it,
+                        modifier = Modifier.align(Alignment.CenterVertically)
                     )
                 }
 
@@ -61,17 +62,19 @@ fun RadioButton() {
         }
         Text(
             text = genderState,
-            modifier = Modifier
-                .padding(start = 10.dp, top = 20.dp)
+            modifier = Modifier.align(Alignment.CenterHorizontally)
         )
 
     }
 }
+
 @Composable
-fun RadioButtonSingleSelection(modifier: Modifier = Modifier) {
+fun RadioButtonSingleSelection() {
+
     val radioOptions = listOf("Calls", "Missed", "Friends")
     val (selectedOption, onOptionSelected) = remember { mutableStateOf(radioOptions[0]) }
-    Column(modifier.selectableGroup()) {
+
+    Column(Modifier.selectableGroup()) {
         radioOptions.forEach { text ->
             Row(
                 Modifier
@@ -82,8 +85,7 @@ fun RadioButtonSingleSelection(modifier: Modifier = Modifier) {
                         onClick = { onOptionSelected(text) },
                         role = Role.RadioButton
                     )
-                    .padding(horizontal = 16.dp),
-                verticalAlignment = Alignment.CenterVertically
+                    .padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically
             ) {
                 RadioButton(
                     selected = (text == selectedOption),

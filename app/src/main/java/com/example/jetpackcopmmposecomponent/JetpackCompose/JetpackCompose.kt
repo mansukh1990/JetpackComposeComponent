@@ -18,8 +18,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.PickImageFromGallery.MultiplePhotoPickerFromGallery
+import com.example.jetpackcopmmposecomponent.component.RadioButton.RadioButtonLayout
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
+import com.example.jetpackcopmmposecomponent.component.radiobuton.RadioButtonSingleSelection
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -138,14 +139,16 @@ class JetpackCompose : ComponentActivity() {
             //PickImageFromGallery()
             //PickImageFromCamera()
             //ShowSwitch(modifier = modifier)
-            //RadioButtonLayout()
+            //RadioButton()
+            //RadioButtonSingleSelection()
+            RadioButtonLayout()
             //HorizontalPagerScreen()
             //VerticalPagerScreen()
             //TabViewLayout(modifier = modifier)
             //CustomTitleBar()
             //CustomToggleButton()
             //PasswordValidationScreen()
-            MultiplePhotoPickerFromGallery()
+            //MultiplePhotoPickerFromGallery()
             //DrawingScreen()
             //SegmentedButtonsComposable()
             //OtpTextField()
@@ -189,7 +192,6 @@ class JetpackCompose : ComponentActivity() {
             //IndeterminateCircularIndicator()
             //PullToRefreshBasic()
             //PullToRefreshCustomStyle()
-            //RadioButtonSingleSelection()
             //Resources()
             //Searchbar()
             //Slider()
