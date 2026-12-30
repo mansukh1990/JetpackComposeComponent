@@ -12,6 +12,7 @@ import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.result.launch
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -21,6 +22,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -30,6 +32,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
@@ -73,12 +77,22 @@ fun PickImageFromGallery() {
                 val source = ImageDecoder.createSource(context.contentResolver, it)
                 ImageDecoder.decodeBitmap(source)
             }
-            Image(
-                bitmap = bitmap?.asImageBitmap()!!,
-                contentDescription = "",
-                modifier = Modifier
-                    .size(200.dp)
-            )
+            bitmap?.let { bitmap ->
+                Image(
+                    bitmap = bitmap.asImageBitmap(),
+                    contentDescription = "Picked Image",
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .padding(2.dp)
+                        .size(200.dp)
+                        .clip(RoundedCornerShape(16.dp))
+                        .border(
+                            width = 1.dp,
+                            color = Color.Gray,
+                            shape = RoundedCornerShape(16.dp)
+                        )
+                )
+            }
         }
     }
 
@@ -96,7 +110,9 @@ fun PickImageFromCamera() {
     }
 
     Column(
+        horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier
+            .fillMaxWidth()
             .padding(vertical = 20.dp, horizontal = 20.dp)
     ) {
         Button(
@@ -110,12 +126,19 @@ fun PickImageFromCamera() {
             modifier = Modifier
                 .height(20.dp)
         )
-        bitmap?.let {
+        bitmap?.let { bitmap ->
             Image(
-                bitmap = bitmap?.asImageBitmap()!!,
-                contentDescription = "",
+                bitmap = bitmap.asImageBitmap(),
+                contentDescription = "Camera Image",
+                contentScale = ContentScale.Crop,
                 modifier = Modifier
                     .size(200.dp)
+                    .clip(RoundedCornerShape(16.dp))
+                    .border(
+                        width = 1.dp,
+                        color = Color.Gray,
+                        shape = RoundedCornerShape(16.dp)
+                    )
             )
         }
 
@@ -125,6 +148,7 @@ fun PickImageFromCamera() {
 
 @Composable
 fun MultiplePhotoPickerFromGallery() {
+
     var imageUris by remember { mutableStateOf<List<Uri>>(emptyList()) }
 
     val multiplePhotoPicker = rememberLauncherForActivityResult(
@@ -136,7 +160,9 @@ fun MultiplePhotoPickerFromGallery() {
 
     LazyColumn (
         verticalArrangement = Arrangement.spacedBy(10.dp),
-        modifier = Modifier.padding(bottom = 10.dp)
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 10.dp, bottom = 10.dp)
     ){
         item {
             Button(
@@ -156,9 +182,15 @@ fun MultiplePhotoPickerFromGallery() {
         items(imageUris) { uri ->
             AsyncImage(
                 model = uri,
-                contentDescription = "",
+                contentDescription = "Gallery Image",
                 modifier = Modifier
-                    .size(248.dp),
+                    .size(248.dp)
+                    .clip(RoundedCornerShape(16.dp))
+                    .border(
+                        width = 1.dp,
+                        color = Color.Gray,
+                        shape = RoundedCornerShape(16.dp)
+                    ),
                 contentScale = ContentScale.Crop
             )
         }

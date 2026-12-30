@@ -18,17 +18,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackcopmmposecomponent.component.`43_snackbar`.AppSnackbar
-import com.example.jetpackcopmmposecomponent.component.ExposedDropdownMenu.ExposedDropdownMenuComposable
-import com.example.jetpackcopmmposecomponent.component.ImageCarousel.ImageCarousel
-import com.example.jetpackcopmmposecomponent.component.MLKitDocumentScanner.MLKitDocumentScanner
-import com.example.jetpackcopmmposecomponent.component.MarqueeText.MarqueeTextLayout
-import com.example.jetpackcopmmposecomponent.component.OtpTextfield.OtpTextField
+import com.example.jetpackcopmmposecomponent.component.PickImageFromGallery.MultiplePhotoPickerFromGallery
 import com.example.jetpackcopmmposecomponent.component.TranslucentStatusBar.TranslucentStatusBar
-import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DatePickerComposable
-import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DateRangePickerComposable
-import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.TimePickerComposable
-import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.TimePickerComposables
-import com.example.jetpackcopmmposecomponent.component.password_validation_realtime.PasswordValidationScreen
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -153,8 +144,8 @@ class JetpackCompose : ComponentActivity() {
             //TabViewLayout(modifier = modifier)
             //CustomTitleBar()
             //CustomToggleButton()
-            PasswordValidationScreen()
-            //MultiplePhotoPickerFromGallery()
+            //PasswordValidationScreen()
+            MultiplePhotoPickerFromGallery()
             //DrawingScreen()
             //SegmentedButtonsComposable()
             //OtpTextField()
