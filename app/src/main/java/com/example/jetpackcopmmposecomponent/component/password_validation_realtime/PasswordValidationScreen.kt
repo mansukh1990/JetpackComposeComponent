@@ -41,6 +41,8 @@ fun PasswordValidationScreen(
             value = viewModel.password,
             onValueChange = viewModel::changePassword,
             isError = !passwordError.isValid,
+            singleLine = true,
+            maxLines = 1,
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 10.dp)
@@ -54,8 +56,8 @@ fun PasswordValidationScreen(
                 condition = "Password must be at least 6 characters",
                 check = passwordError.hasMinLength
             )
-            ConditionRow(condition = "Has special character", check = passwordError.hasSpecialChar)
-            ConditionRow(condition = "Has capital letter", check = passwordError.hasCapitalLetter)
+            ConditionRow(condition = "Has special character (!@#$%^&*)", check = passwordError.hasSpecialChar)
+            ConditionRow(condition = "Has capital letter (A-Z)", check = passwordError.hasCapitalLetter)
         }
     }
 }

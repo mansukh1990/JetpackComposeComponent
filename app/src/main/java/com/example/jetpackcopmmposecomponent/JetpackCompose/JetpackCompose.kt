@@ -28,6 +28,7 @@ import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DatePic
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.DateRangePickerComposable
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.TimePickerComposable
 import com.example.jetpackcopmmposecomponent.component.dateandtimepicker.TimePickerComposables
+import com.example.jetpackcopmmposecomponent.component.password_validation_realtime.PasswordValidationScreen
 import com.example.jetpackcopmmposecomponent.ui.theme.JetpackComposeComponentTheme
 
 class JetpackCompose : ComponentActivity() {
@@ -152,11 +153,11 @@ class JetpackCompose : ComponentActivity() {
             //TabViewLayout(modifier = modifier)
             //CustomTitleBar()
             //CustomToggleButton()
-            //PasswordValidationScreen()
+            PasswordValidationScreen()
             //MultiplePhotoPickerFromGallery()
             //DrawingScreen()
             //SegmentedButtonsComposable()
-            OtpTextField()
+            //OtpTextField()
             //LottieAnimationComposable()
             //ImageLoaderComposable()
             //ImageForCoilComposable()
